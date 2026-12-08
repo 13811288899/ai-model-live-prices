@@ -1,9 +1,9 @@
-# AI Model Live Prices (290+ Models, Updated Every 6 Hours)
+# AI Model Live Prices (291+ Models, Updated Every 6 Hours)
 
-An open, automatically refreshed price tracker covering **290 live AI models** across LLMs, image generation, video generation, text-to-speech, speech-to-text, embeddings, rerankers, music, and OCR.
+An open, automatically refreshed price tracker covering **291 live AI models** across LLMs, image generation, video generation, text-to-speech, speech-to-text, embeddings, rerankers, music, and OCR.
 
-- **Latest Catalog Snapshot**: `2026-12-08 18:41`
-- **Coverage Breakdown**: Chat & Reasoning: 117, Image Generation: 25, Video Generation: 71, Text-to-Speech (TTS): 24, Speech-to-Text (STT): 15, Embeddings: 11, Rerank: 16, Music Generation: 5, OCR / Document Parsing: 6
+- **Latest Catalog Snapshot**: `2026-12-09 07:30`
+- **Coverage Breakdown**: Chat & Reasoning: 116, Image Generation: 25, Video Generation: 71, Text-to-Speech (TTS): 24, Speech-to-Text (STT): 17, Embeddings: 11, Rerank: 16, Music Generation: 5, OCR / Document Parsing: 6
 - **Full Price Table**: [`PRICES.md`](./PRICES.md)
 - **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-pricing.html?utm_source=github&utm_medium=repo)
 
@@ -12,14 +12,14 @@ An open, automatically refreshed price tracker covering **290 live AI models** a
 | Model ID | Category | Live Pay-As-You-Go Price (USD) |
 |---|---|---|
 | `openai/gpt-6-luna` | Chat & Reasoning | $0.135 in / $0.675 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1017` | Chat & Reasoning | $0.0607 in / $0.3037 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1017` | Chat & Reasoning | $0.0607 in / $0.3375 out (per 1M tokens) |
 | `anthropic/claude-sonnet-5-5` | Chat & Reasoning | $2.7 in / $13.5 out (per 1M tokens) |
 | `gemini-3.7-flash` | Chat & Reasoning | $0.9113 in / $4.5563 out (per 1M tokens) |
 | `MiniMaxAI/MiniMax-M3` | Chat & Reasoning | $0.378 in / $1.485 out (per 1M tokens) |
 | `black-forest-labs/FLUX.2-flex` | Image Generation | $0.0405 / image |
 | `google/veo-3.1-lite` | Video Generation | $0.0675–$0.108 / sec |
 
-> View all 290 models in [`PRICES.md`](./PRICES.md) or browse the live catalog at [666gogogo.com/models.html](https://www.666gogogo.com/models.html?utm_source=github&utm_medium=repo).
+> View all 291 models in [`PRICES.md`](./PRICES.md) or browse the live catalog at [666gogogo.com/models.html](https://www.666gogogo.com/models.html?utm_source=github&utm_medium=repo).
 
 ## Related Guides & Real-Time Access Notes
 
