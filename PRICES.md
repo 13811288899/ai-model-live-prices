@@ -1,8 +1,8 @@
 # Full AI Model Live Prices (296 Models)
 
-- **Catalog Snapshot**: `2026-12-14 04:42` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-14 07:42` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
-- **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-pricing.html?utm_source=github&utm_medium=prices)
+- **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
 
 ## Category Index
@@ -95,7 +95,7 @@
 | `meta/muse-wonder-1.0` | Muse Wonder 1.0 | Meta | — | $5.94 in / $29.7 out (per 1M tokens) |
 | `MiniMaxAI/MiniMax-M3` | MiniMax M3 | MiniMax | 245K | $0.378 in / $1.485 out (per 1M tokens) |
 | `mistralai/mistral-large-4-0` | Mistral Large 4.0 | Mistral | 128K | $0.945 in / $2.835 out (per 1M tokens) |
-| `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $0.81 in / $20.25 out (per 1M tokens) |
+| `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $2.025 in / $12.96 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.6875 in / $10.935 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro-highspeed` | Kimi K3 1 Pro Highspeed | Moonshot | 200K | $5.4 in / $27 out (per 1M tokens) |
 | `moonshotai/kimi-k2.5` | Kimi K2.5 | Moonshot | 200K | $0.81 in / $4.05 out (per 1M tokens) |

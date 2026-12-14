@@ -2,10 +2,10 @@
 
 An open, automatically refreshed price tracker covering **296 live AI models** across LLMs, image generation, video generation, text-to-speech, speech-to-text, embeddings, rerankers, music, and OCR.
 
-- **Latest Catalog Snapshot**: `2026-12-14 04:42`
+- **Latest Catalog Snapshot**: `2026-12-14 07:42`
 - **Coverage Breakdown**: Chat & Reasoning: 123, Image Generation: 25, Video Generation: 71, Text-to-Speech (TTS): 24, Speech-to-Text (STT): 17, Embeddings: 9, Rerank: 16, Music Generation: 5, OCR / Document Parsing: 6
 - **Full Price Table**: [`PRICES.md`](./PRICES.md)
-- **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-pricing.html?utm_source=github&utm_medium=repo)
+- **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=repo)
 
 ## Selected Live Prices Snapshot
 
@@ -24,7 +24,7 @@ An open, automatically refreshed price tracker covering **296 live AI models** a
 ## Related Guides & Real-Time Access Notes
 
 - **Pay-As-You-Go vs Subscription & Aggregators**: [666 AI vs OpenRouter](https://www.666gogogo.com/en/dev/openrouter-alternative.html?utm_source=github&utm_medium=repo) · [ChatGPT Plus Pay-As-You-Go Comparison](https://www.666gogogo.com/en/dev/chatgpt-plus-pay-as-you-go.html?utm_source=github&utm_medium=repo)
-- **Hong Kong Access & Payment Compatibility**: [Hong Kong Live Test & Pricing](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=repo) · [Poe Alternative in Hong Kong](https://www.666gogogo.com/en/dev/poe-alternative-hong-kong.html?utm_source=github&utm_medium=repo)
+- **Regional Pay-As-You-Go Guides**: [India Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-india.html?utm_source=github&utm_medium=repo) · [Brazil Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-brazil.html?utm_source=github&utm_medium=repo) · [Hong Kong Live Test & Pricing](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=repo) · [Poe Alternative in Hong Kong](https://www.666gogogo.com/en/dev/poe-alternative-hong-kong.html?utm_source=github&utm_medium=repo)
 - **Developer Quickstart & OpenAI-Compatible Usage**: [API Documentation](https://www.666gogogo.com/docs.html?utm_source=github&utm_medium=repo) (sign in to copy account endpoint and API key from the dashboard)
 
 ## How Automated Updates Work
