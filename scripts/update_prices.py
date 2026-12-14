@@ -128,7 +128,7 @@ def build_prices_md(models: list[dict], updated_at: str) -> tuple[str, int]:
         "",
         f"- **Catalog Snapshot**: `{updated_at}` (auto-refreshed every 6 hours)",
         "- **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)",
-        "- **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-pricing.html?utm_source=github&utm_medium=prices)",
+        "- **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)",
         "- **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)",
         "",
         "## Category Index",
@@ -199,7 +199,7 @@ An open, automatically refreshed price tracker covering **{len(models)} live AI 
 - **Latest Catalog Snapshot**: `{updated_at}`
 - **Coverage Breakdown**: {cat_summary}
 - **Full Price Table**: [`PRICES.md`](./PRICES.md)
-- **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-pricing.html?utm_source=github&utm_medium=repo)
+- **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=repo)
 
 ## Selected Live Prices Snapshot
 
@@ -212,7 +212,7 @@ An open, automatically refreshed price tracker covering **{len(models)} live AI 
 ## Related Guides & Real-Time Access Notes
 
 - **Pay-As-You-Go vs Subscription & Aggregators**: [666 AI vs OpenRouter](https://www.666gogogo.com/en/dev/openrouter-alternative.html?utm_source=github&utm_medium=repo) · [ChatGPT Plus Pay-As-You-Go Comparison](https://www.666gogogo.com/en/dev/chatgpt-plus-pay-as-you-go.html?utm_source=github&utm_medium=repo)
-- **Hong Kong Access & Payment Compatibility**: [Hong Kong Live Test & Pricing](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=repo) · [Poe Alternative in Hong Kong](https://www.666gogogo.com/en/dev/poe-alternative-hong-kong.html?utm_source=github&utm_medium=repo)
+- **Regional Pay-As-You-Go Guides**: [India Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-india.html?utm_source=github&utm_medium=repo) · [Brazil Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-brazil.html?utm_source=github&utm_medium=repo) · [Hong Kong Live Test & Pricing](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=repo) · [Poe Alternative in Hong Kong](https://www.666gogogo.com/en/dev/poe-alternative-hong-kong.html?utm_source=github&utm_medium=repo)
 - **Developer Quickstart & OpenAI-Compatible Usage**: [API Documentation](https://www.666gogogo.com/docs.html?utm_source=github&utm_medium=repo) (sign in to copy account endpoint and API key from the dashboard)
 
 ## How Automated Updates Work
