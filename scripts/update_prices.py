@@ -200,6 +200,8 @@ An open, automatically refreshed price tracker covering **{len(models)} live AI 
 - **Coverage Breakdown**: {cat_summary}
 - **Full Price Table**: [`PRICES.md`](./PRICES.md)
 - **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=repo)
+- **AI API Cost Calculator (Pay-As-You-Go vs $20/mo Plans)**: [Compare Monthly Spend in USD / INR / BRL / IDR / HKD](https://www.666gogogo.com/en/tools/ai-cost-calculator.html?utm_source=github&utm_medium=repo)
+- **Head-to-Head Model Comparisons (Live Price & 7-Day Probe Speed)**: [Model vs Model Directory](https://www.666gogogo.com/en/compare/?utm_source=github&utm_medium=repo)
 
 ## Selected Live Prices Snapshot
 
@@ -212,7 +214,7 @@ An open, automatically refreshed price tracker covering **{len(models)} live AI 
 ## Related Guides & Real-Time Access Notes
 
 - **Pay-As-You-Go vs Subscription & Aggregators**: [666 AI vs OpenRouter](https://www.666gogogo.com/en/dev/openrouter-alternative.html?utm_source=github&utm_medium=repo) · [ChatGPT Plus Pay-As-You-Go Comparison](https://www.666gogogo.com/en/dev/chatgpt-plus-pay-as-you-go.html?utm_source=github&utm_medium=repo)
-- **Regional Pay-As-You-Go Guides**: [India Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-india.html?utm_source=github&utm_medium=repo) · [Brazil Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-brazil.html?utm_source=github&utm_medium=repo) · [Hong Kong Live Test & Pricing](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=repo) · [Poe Alternative in Hong Kong](https://www.666gogogo.com/en/dev/poe-alternative-hong-kong.html?utm_source=github&utm_medium=repo)
+- **Regional Pay-As-You-Go Guides**: [India Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-india.html?utm_source=github&utm_medium=repo) · [Brazil Pay-As-You-Go AI Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-brazil.html?utm_source=github&utm_medium=repo) · [Hong Kong Live Test & Pricing](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=repo) · [Poe Alternative in Hong Kong](https://www.666gogogo.com/en/dev/poe-alternative-hong-kong.html?utm_source=github&utm_medium=repo) · [Indonesia Pay-As-You-Go Guide](https://www.666gogogo.com/en/dev/pay-as-you-go-ai-indonesia.html?utm_source=github&utm_medium=repo) · [OpenAI Card Declined Fix](https://www.666gogogo.com/en/dev/openai-billing-card-declined-fix.html?utm_source=github&utm_medium=repo)
 - **Developer Quickstart & OpenAI-Compatible Usage**: [API Documentation](https://www.666gogogo.com/docs.html?utm_source=github&utm_medium=repo) (sign in to copy account endpoint and API key from the dashboard)
 
 ## How Automated Updates Work
