@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (296 Models)
 
-- **Catalog Snapshot**: `2026-12-14 10:41` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-14 21:42` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -26,7 +26,6 @@
 | `alibaba/qwen3.7-max` | Qwen3.7 Max | Qwen | 128K | $1.9913 in / $5.9738 out (per 1M tokens) |
 | `alibaba/qwen3.8-max` | Qwen3.8 Max | Qwen | 128K | $2.295 in / $6.885 out (per 1M tokens) |
 | `alibaba/qwen4-max` | Qwen4 Max | Qwen | 32K | $1.62 in / $4.86 out (per 1M tokens) |
-| `alibaba:deepseek/deepseek-v4-pro` | DeepSeek V4 Pro | DeepSeek | 64K | $0.2819 in / $0.5638 out (per 1M tokens) |
 | `anthropic/claude-fable-5` | Claude Fable 5 | Anthropic | 200K | $13.5 in / $67.5 out (per 1M tokens) |
 | `anthropic/claude-fable-5-1` | Claude Fable 5.1 | Anthropic | 200K | $13.5 in / $67.5 out (per 1M tokens) |
 | `anthropic/claude-fable-5-2` | Claude Fable 5.2 | Anthropic | 200K | $10.8 in / $54 out (per 1M tokens) |
@@ -52,11 +51,12 @@
 | `deepseek-ai/DeepSeek-V4-Flash-0731` | DeepSeek V4 Flash 0731 | DeepSeek | 64K | $0.081 in / $0.3645 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017-fast` | DeepSeek V4.1 Flash 1017 Fast | DeepSeek | 64K | $0.81 in / $3.24 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017-spot` | DeepSeek V4.1 Flash 1017 Spot | DeepSeek | 64K | $0.27 in / $1.08 out (per 1M tokens) |
-| `deepseek-v4-flash` | DeepSeek V4 Flash | DeepSeek | 64K | $0.0945 in / $0.189 out (per 1M tokens) |
+| `deepseek-v4-flash` | DeepSeek V4 Flash | DeepSeek | 64K | $0.1115 in / $0.223 out (per 1M tokens) |
+| `deepseek-v4-pro` | DeepSeek V4 Pro | DeepSeek | 64K | $0.891 in / $2.673 out (per 1M tokens) |
 | `deepseek/deepseek-r1` | DeepSeek R1 | DeepSeek | 64K | $0.8156 in / $3.2651 out (per 1M tokens) |
 | `deepseek/deepseek-r1-0528` | DeepSeek R1 0528 | DeepSeek | 64K | $0.675 in / $2.943 out (per 1M tokens) |
 | `deepseek/deepseek-v4-flash-vision-exp` | DeepSeek V4 Flash Vision Exp | DeepSeek | 64K | $0.2025 in / $0.81 out (per 1M tokens) |
-| `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $1.404 in / $2.808 out (per 1M tokens) |
+| `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $0.891 in / $2.7 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash` | DeepSeek V4.1 Flash | DeepSeek | 64K | $0.0911 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.108 in / $0.351 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | DeepSeek V4.1 Flash 1017:tee | DeepSeek | 64K | $0.405 in / $1.62 out (per 1M tokens) |
@@ -96,7 +96,7 @@
 | `MiniMaxAI/MiniMax-M3` | MiniMax M3 | MiniMax | 245K | $0.378 in / $1.485 out (per 1M tokens) |
 | `mistralai/mistral-large-4-0` | Mistral Large 4.0 | Mistral | 128K | $0.945 in / $2.835 out (per 1M tokens) |
 | `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $2.025 in / $12.96 out (per 1M tokens) |
-| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.6875 in / $10.935 out (per 1M tokens) |
+| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.35 in / $10.935 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro-highspeed` | Kimi K3 1 Pro Highspeed | Moonshot | 200K | $5.4 in / $27 out (per 1M tokens) |
 | `moonshotai/kimi-k2.5` | Kimi K2.5 | Moonshot | 200K | $0.81 in / $4.05 out (per 1M tokens) |
 | `moonshotai/kimi-k2.6` | Kimi K2.6 | Moonshot | 200K | $0.8775 in / $4.6035 out (per 1M tokens) |
@@ -115,10 +115,10 @@
 | `openai/gpt-6.2-astra-healthcare` | GPT 6.2 Astra Healthcare | OpenAI | — | $10.8 in / $54 out (per 1M tokens) |
 | `openai/gpt-6.2-sol-healthcare` | GPT 6.2 Sol Healthcare | OpenAI | — | $2.7 in / $13.5 out (per 1M tokens) |
 | `qwen/qwen3.6-plus` | Qwen3.6 Plus | Qwen | 128K | $0.4388 in / $2.6325 out (per 1M tokens) |
-| `Qwen/Qwen3.7-Plus` | Qwen3.7 Plus | Qwen | 128K | $0.2981 in / $1.1891 out (per 1M tokens) |
+| `Qwen/Qwen3.7-Plus` | Qwen3.7 Plus | Qwen | 128K | $0.432 in / $1.728 out (per 1M tokens) |
 | `Qwen/Qwen3.8-2.4T-A95B` | Qwen3.8 2.4T A95B | Qwen | 128K | $2.7 in / $8.1 out (per 1M tokens) |
 | `qwen/qwen3.8-27b` | Qwen3.8 27b | Qwen | 128K | $0.2362 in / $1.8225 out (per 1M tokens) |
-| `Qwen/Qwen3.8-Flash` | Qwen3.8 Flash | Qwen | 128K | $0.2025 in / $0.6846 out (per 1M tokens) |
+| `Qwen/Qwen3.8-Flash` | Qwen3.8 Flash | Qwen | 128K | $0.2025 in / $0.675 out (per 1M tokens) |
 | `qwen/qwen3.8-max-0902` | Qwen3.8 Max 0902 | Qwen | 128K | $2.2275 in / $6.6838 out (per 1M tokens) |
 | `reflection/beam-1.0-501b-a23b` | Beam 1.0 501b A23b | Reflection | — | $0.3571 in / $1.4283 out (per 1M tokens) |
 | `stepfun-ai/Step-5` | Stepfun-ai Step 5 | Stepfun-ai | — | $1.35 in / $3.645 out (per 1M tokens) |
