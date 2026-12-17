@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (290 Models)
 
-- **Catalog Snapshot**: `2026-12-17 04:43` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-17 13:44` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -53,16 +53,16 @@
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017-fast` | DeepSeek V4.1 Flash 1017 Fast | DeepSeek | 64K | $0.81 in / $3.24 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017-spot` | DeepSeek V4.1 Flash 1017 Spot | DeepSeek | 64K | $0.27 in / $1.08 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1214-spot` | DeepSeek V4.1 Flash 1214 Spot | DeepSeek | 64K | $0.081 in / $0.324 out (per 1M tokens) |
-| `deepseek-v4-flash` | DeepSeek V4 Flash | DeepSeek | 64K | $0.0945 in / $0.189 out (per 1M tokens) |
+| `deepseek-v4-flash` | DeepSeek V4 Flash | DeepSeek | 64K | $0.1115 in / $0.223 out (per 1M tokens) |
 | `deepseek/deepseek-r1` | DeepSeek R1 | DeepSeek | 64K | $0.8156 in / $3.2651 out (per 1M tokens) |
 | `deepseek/deepseek-r1-0528` | DeepSeek R1 0528 | DeepSeek | 64K | $0.675 in / $2.943 out (per 1M tokens) |
 | `deepseek/deepseek-v4-flash-vision-exp` | DeepSeek V4 Flash Vision Exp | DeepSeek | 64K | $0.2025 in / $0.81 out (per 1M tokens) |
-| `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $0.7841 in / $2.7 out (per 1M tokens) |
+| `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $1.0377 in / $3.113 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash` | DeepSeek V4.1 Flash | DeepSeek | 64K | $0.0911 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-0910` | DeepSeek V4.1 Flash 0910 | DeepSeek | 64K | $0.4455 in / $1.782 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0688 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | DeepSeek V4.1 Flash 1017:tee | DeepSeek | 64K | $0.405 in / $1.62 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.108 in / $0.324 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.081 in / $0.405 out (per 1M tokens) |
 | `fireworks/inkling` | Inkling | Fireworks | — | $1.4283 in / $5.7846 out (per 1M tokens) |
 | `gemini-3-flash-preview` | Gemini 3 Flash Preview | Google | 1000K | $0.3375 in / $2.025 out (per 1M tokens) |
 | `gemini-3.5-flash` | Gemini 3.5 Flash | Google | 1000K | $1.8225 in / $10.935 out (per 1M tokens) |
@@ -96,7 +96,7 @@
 | `meta/muse-wonder` | Muse Wonder | Meta | — | $5.4 in / $27 out (per 1M tokens) |
 | `MiniMaxAI/MiniMax-M3` | MiniMax M3 | MiniMax | 245K | $0.378 in / $1.485 out (per 1M tokens) |
 | `mistralai/mistral-large-4-0` | Mistral Large 4.0 | Mistral | 128K | $0.945 in / $2.835 out (per 1M tokens) |
-| `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $2.025 in / $12.96 out (per 1M tokens) |
+| `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $0.81 in / $20.25 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.35 in / $10.8 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro-highspeed` | Kimi K3 1 Pro Highspeed | Moonshot | 200K | $5.4 in / $27 out (per 1M tokens) |
 | `moonshotai/kimi-k2.5` | Kimi K2.5 | Moonshot | 200K | $0.81 in / $4.05 out (per 1M tokens) |
@@ -119,9 +119,9 @@
 | `Qwen/Qwen3.7-Plus` | Qwen3.7 Plus | Qwen | 128K | $0.432 in / $1.728 out (per 1M tokens) |
 | `Qwen/Qwen3.8-2.4T-A95B` | Qwen3.8 2.4T A95B | Qwen | 128K | $2.7 in / $8.1 out (per 1M tokens) |
 | `qwen/qwen3.8-27b` | Qwen3.8 27b | Qwen | 128K | $0.2362 in / $1.8225 out (per 1M tokens) |
-| `Qwen/Qwen3.8-Flash` | Qwen3.8 Flash | Qwen | 128K | $0.2025 in / $0.675 out (per 1M tokens) |
+| `Qwen/Qwen3.8-Flash` | Qwen3.8 Flash | Qwen | 128K | $0.2025 in / $0.6345 out (per 1M tokens) |
 | `qwen/qwen3.8-max-0902` | Qwen3.8 Max 0902 | Qwen | 128K | $2.2275 in / $6.6838 out (per 1M tokens) |
-| `reflection/beam-1.0-501b-a23b` | Beam 1.0 501b A23b | Reflection | — | $0.405 in / $1.35 out (per 1M tokens) |
+| `reflection/beam-1.0-501b-a23b` | Beam 1.0 501b A23b | Reflection | — | $0.351 in / $1.35 out (per 1M tokens) |
 | `stepfun-ai/Step-5` | Stepfun-ai Step 5 | Stepfun-ai | — | $1.35 in / $3.645 out (per 1M tokens) |
 | `stepfun/step-5` | StepFun Step 5 | StepFun | — | $1.35 in / $3.645 out (per 1M tokens) |
 | `stepfun/step-5-preview` | Step 5 Preview | StepFun | — | $1.5593 in / $4.4549 out (per 1M tokens) |
@@ -133,7 +133,7 @@
 | `uncensored/glm-5.3` | Uncensored GLM 5.3 | Uncensored | 128K | $2.835 in / $8.9101 out (per 1M tokens) |
 | `uncensored/glm-5.3-flash` | Uncensored GLM 5.3 Flash | Uncensored | 128K | $0.2228 in / $0.7425 out (per 1M tokens) |
 | `uncensored/kimi-k3.1-pro` | Kimi K3.1 Pro | Uncensored | 200K | $2.8958 in / $15.1471 out (per 1M tokens) |
-| `x-ai/grok-4.20-multi-agent` | Grok 4.20 Multi Agent | xAI | 256K | $3.375 in / $6.75 out (per 1M tokens) |
+| `x-ai/grok-4.20-multi-agent` | Grok 4.20 Multi Agent | xAI | 256K | $1.6875 in / $3.375 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-flash` | Mimo V2.6 Flash | Xiaomi | — | $0.2 in / $0.3999 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-flash-mopd` | Mimo V2.6 Flash Mopd | Xiaomi | — | $0.675 in / $1.35 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-pro` | Mimo V2.6 Pro | Xiaomi | — | $0.5873 in / $1.1745 out (per 1M tokens) |
