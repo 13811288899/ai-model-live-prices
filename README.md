@@ -1,9 +1,9 @@
-# AI Model Live Prices (290+ Models, Updated Every 6 Hours)
+# AI Model Live Prices (292+ Models, Updated Every 6 Hours)
 
-An open, automatically refreshed price tracker covering **290 live AI models** across LLMs, image generation, video generation, text-to-speech, speech-to-text, embeddings, rerankers, music, and OCR.
+An open, automatically refreshed price tracker covering **292 live AI models** across LLMs, image generation, video generation, text-to-speech, speech-to-text, embeddings, rerankers, music, and OCR.
 
-- **Latest Catalog Snapshot**: `2026-12-18 05:42`
-- **Coverage Breakdown**: Chat & Reasoning: 123, Image Generation: 21, Video Generation: 69, Text-to-Speech (TTS): 24, Speech-to-Text (STT): 17, Embeddings: 9, Rerank: 16, Music Generation: 5, OCR / Document Parsing: 6
+- **Latest Catalog Snapshot**: `2026-12-18 12:42`
+- **Coverage Breakdown**: Chat & Reasoning: 125, Image Generation: 21, Video Generation: 69, Text-to-Speech (TTS): 24, Speech-to-Text (STT): 17, Embeddings: 9, Rerank: 16, Music Generation: 5, OCR / Document Parsing: 6
 - **Full Price Table**: [`PRICES.md`](./PRICES.md)
 - **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=repo)
 - **AI API Cost Calculator (Pay-As-You-Go vs $20/mo Plans)**: [Compare Monthly Spend in USD / INR / BRL / IDR / HKD](https://www.666gogogo.com/en/tools/ai-cost-calculator.html?utm_source=github&utm_medium=repo)
@@ -20,7 +20,7 @@ An open, automatically refreshed price tracker covering **290 live AI models** a
 | `MiniMaxAI/MiniMax-M3` | Chat & Reasoning | $0.378 in / $1.485 out (per 1M tokens) |
 | `google/veo-3.1-lite` | Video Generation | $0.0675–$0.108 / sec |
 
-> View all 290 models in [`PRICES.md`](./PRICES.md) or browse the live catalog at [666gogogo.com/models.html](https://www.666gogogo.com/models.html?utm_source=github&utm_medium=repo).
+> View all 292 models in [`PRICES.md`](./PRICES.md) or browse the live catalog at [666gogogo.com/models.html](https://www.666gogogo.com/models.html?utm_source=github&utm_medium=repo).
 
 ## Related Guides & Real-Time Access Notes
 
