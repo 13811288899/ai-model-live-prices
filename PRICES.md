@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (292 Models)
 
-- **Catalog Snapshot**: `2026-12-19 12:42` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-19 19:42` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -135,7 +135,7 @@
 | `uncensored/glm-5.3-flash` | Uncensored GLM 5.3 Flash | Uncensored | 128K | $0.2228 in / $0.7425 out (per 1M tokens) |
 | `uncensored/kimi-k3.1-pro` | Kimi K3.1 Pro | Uncensored | 200K | $2.8958 in / $15.1471 out (per 1M tokens) |
 | `x-ai/grok-4.20-multi-agent` | Grok 4.20 Multi Agent | xAI | 256K | $1.6875 in / $3.375 out (per 1M tokens) |
-| `xiaomi/mimo-v2.6-flash` | Mimo V2.6 Flash | Xiaomi | — | $0.2 in / $0.3999 out (per 1M tokens) |
+| `xiaomi/mimo-v2.6-flash` | Mimo V2.6 Flash | Xiaomi | — | $0.189 in / $0.378 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-flash-mopd` | Mimo V2.6 Flash Mopd | Xiaomi | — | $0.675 in / $1.35 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-pro` | Mimo V2.6 Pro | Xiaomi | — | $0.5873 in / $1.1745 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-pro-ultraspeed` | Mimo V2.6 Pro Ultraspeed | Xiaomi | — | $5.8725 in / $11.745 out (per 1M tokens) |
