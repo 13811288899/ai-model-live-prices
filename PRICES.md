@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (292 Models)
 
-- **Catalog Snapshot**: `2026-12-19 05:42` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-19 12:42` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -58,12 +58,12 @@
 | `deepseek/deepseek-r1` | DeepSeek R1 | DeepSeek | 64K | $0.8156 in / $3.2651 out (per 1M tokens) |
 | `deepseek/deepseek-r1-0528` | DeepSeek R1 0528 | DeepSeek | 64K | $0.675 in / $2.943 out (per 1M tokens) |
 | `deepseek/deepseek-v4-flash-vision-exp` | DeepSeek V4 Flash Vision Exp | DeepSeek | 64K | $0.2025 in / $0.81 out (per 1M tokens) |
-| `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $0.891 in / $2.7 out (per 1M tokens) |
+| `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $1.0377 in / $3.113 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash` | DeepSeek V4.1 Flash | DeepSeek | 64K | $0.0911 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-0910` | DeepSeek V4.1 Flash 0910 | DeepSeek | 64K | $0.4455 in / $1.782 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0688 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | DeepSeek V4.1 Flash 1017:tee | DeepSeek | 64K | $0.405 in / $1.62 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0729 in / $0.405 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0486 in / $0.405 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | DeepSeek V4.1 Flash 1214:tee | DeepSeek | 64K | $0.81 in / $1.9575 out (per 1M tokens) |
 | `fireworks/inkling` | Inkling | Fireworks | — | $1.4283 in / $5.7846 out (per 1M tokens) |
 | `gemini-3-flash-preview` | Gemini 3 Flash Preview | Google | 1000K | $0.3375 in / $2.025 out (per 1M tokens) |
@@ -89,7 +89,6 @@
 | `grok-4.7` | Grok 4.7 | xAI | 256K | $2.7 in / $8.1 out (per 1M tokens) |
 | `inclusionai/ling-3.1-flash` | Ling 3.1 Flash | InclusionAI | — | $0.1013 in / $0.3037 out (per 1M tokens) |
 | `liquid/lfm-3-1.7b:free` | Lfm 3.1.7b | Liquid | — | $0.027 in / $0.027 out (per 1M tokens) |
-| `meta/muse-ember-1.0` | Muse Ember 1.0 | Meta | — | $0.1485 in / $0.7425 out (per 1M tokens) |
 | `meta/muse-ember-1.1` | Muse Ember 1.1 | Meta | — | $0.0945 in / $0.4725 out (per 1M tokens) |
 | `meta/muse-spark-1.1` | Muse Spark 1.1 | Meta | — | $1.6875 in / $5.7375 out (per 1M tokens) |
 | `meta/muse-spark-1.2` | Muse Spark 1.2 | Meta | — | $1.6875 in / $5.7375 out (per 1M tokens) |
@@ -99,10 +98,11 @@
 | `MiniMaxAI/MiniMax-M3` | MiniMax M3 | MiniMax | 245K | $0.378 in / $1.485 out (per 1M tokens) |
 | `mistralai/mistral-large-4-0` | Mistral Large 4.0 | Mistral | 128K | $0.945 in / $2.835 out (per 1M tokens) |
 | `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $0.81 in / $20.25 out (per 1M tokens) |
-| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.4715 in / $10.935 out (per 1M tokens) |
+| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.35 in / $10.935 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro-highspeed` | Kimi K3 1 Pro Highspeed | Moonshot | 200K | $5.4 in / $27 out (per 1M tokens) |
 | `moonshotai/kimi-k2.5` | Kimi K2.5 | Moonshot | 200K | $0.81 in / $4.05 out (per 1M tokens) |
 | `moonshotai/kimi-k2.6` | Kimi K2.6 | Moonshot | 200K | $0.8775 in / $4.6035 out (per 1M tokens) |
+| `moonshotai/kimi-k3:tee` | Kimi K3:tee | Moonshot | 200K | $2.4975 in / $12.8249 out (per 1M tokens) |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | Nemotron 3 Nano Omni 30b A3b Reasoning | NVIDIA | — | $0.081 in / $0.081 out (per 1M tokens) |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | Nemotron 3 Ultra 550b A55b | NVIDIA | — | $0.081 in / $0.081 out (per 1M tokens) |
 | `nvidia/nemotron-3.5-lightning:free` | Nemotron 3.5 Lightning | NVIDIA | — | $0.081 in / $0.081 out (per 1M tokens) |
