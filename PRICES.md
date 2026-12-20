@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (291 Models)
 
-- **Catalog Snapshot**: `2026-12-20 12:43` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-20 19:42` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -66,7 +66,7 @@
 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0486 in / $0.405 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | DeepSeek V4.1 Flash 1214:tee | DeepSeek | 64K | $0.81 in / $1.9575 out (per 1M tokens) |
 | `fireworks/inkling` | Inkling | Fireworks | — | $1.4283 in / $5.7846 out (per 1M tokens) |
-| `gemini-3-flash-preview` | Gemini 3 Flash Preview | Google | 1000K | $0.3375 in / $2.025 out (per 1M tokens) |
+| `gemini-3-flash-preview` | Gemini 3 Flash Preview | Google | 1000K | $0.675 in / $4.05 out (per 1M tokens) |
 | `gemini-3.6-flash` | Gemini 3.6 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
 | `gemini-3.7-flash` | Gemini 3.7 Flash | Google | 1000K | $0.9113 in / $4.5563 out (per 1M tokens) |
 | `gemini-3.8-flash` | Gemini 3.8 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
@@ -77,10 +77,10 @@
 | `glm-5-turbo` | GLM 5 Turbo | Zhipu GLM | 128K | $1.1138 in / $4.9005 out (per 1M tokens) |
 | `glm-5v-turbo` | GLM 5v Turbo | Zhipu GLM | 128K | $1.1138 in / $4.9005 out (per 1M tokens) |
 | `google/gemini-2.5-pro` | Gemini 2.5 Pro | Google | 1000K | $1.6875 in / $13.5 out (per 1M tokens) |
-| `google/gemini-3.1-pro-preview` | Gemini 3.1 Pro Preview | Google | 1000K | $1.35 in / $8.1 out (per 1M tokens) |
+| `google/gemini-3.1-pro-preview` | Gemini 3.1 Pro Preview | Google | 1000K | $2.7 in / $16.2 out (per 1M tokens) |
 | `google/gemini-3.1-pro-preview-customtools` | Gemini 3.1 Pro Preview Customtools | Google | 1000K | $2.7 in / $16.2 out (per 1M tokens) |
 | `google/gemini-3.5-flash` | Gemini 3.5 Flash | Google | 1000K | $1.0125 in / $6.075 out (per 1M tokens) |
-| `google/gemini-4-carbon` | Gemini 4 Carbon | Google | 1000K | $5.4 in / $27 out (per 1M tokens) |
+| `google/gemini-4-carbon` | Gemini 4 Carbon | Google | 1000K | $5.94 in / $29.7 out (per 1M tokens) |
 | `google/gemini-4-hydrogen` | Gemini 4 Hydrogen | Google | 1000K | $2.025 in / $10.125 out (per 1M tokens) |
 | `google/gemini-4-neon` | Gemini 4 Neon | Google | 1000K | $4.05 in / $20.25 out (per 1M tokens) |
 | `gpt-6.1-sol` | GPT 6.1 Sol | OpenAI | — | $2.7 in / $13.5 out (per 1M tokens) |
@@ -135,7 +135,7 @@
 | `uncensored/glm-5.3-flash` | Uncensored GLM 5.3 Flash | Uncensored | 128K | $0.2228 in / $0.7425 out (per 1M tokens) |
 | `uncensored/kimi-k3.1-pro` | Kimi K3.1 Pro | Uncensored | 200K | $2.8958 in / $15.1471 out (per 1M tokens) |
 | `x-ai/grok-4.20-multi-agent` | Grok 4.20 Multi Agent | xAI | 256K | $1.6875 in / $3.375 out (per 1M tokens) |
-| `xiaomi/mimo-v2.6-flash` | Mimo V2.6 Flash | Xiaomi | — | $0.189 in / $0.378 out (per 1M tokens) |
+| `xiaomi/mimo-v2.6-flash` | Mimo V2.6 Flash | Xiaomi | — | $0.2 in / $0.3999 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-flash-mopd` | Mimo V2.6 Flash Mopd | Xiaomi | — | $0.675 in / $1.35 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-pro` | Mimo V2.6 Pro | Xiaomi | — | $0.5873 in / $1.1745 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-pro-ultraspeed` | Mimo V2.6 Pro Ultraspeed | Xiaomi | — | $5.8725 in / $11.745 out (per 1M tokens) |
