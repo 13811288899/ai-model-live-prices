@@ -2,7 +2,7 @@
 
 An open, automatically refreshed price tracker covering **293 live AI models** across LLMs, image generation, video generation, text-to-speech, speech-to-text, embeddings, rerankers, music, and OCR.
 
-- **Latest Catalog Snapshot**: `2026-12-25 06:43`
+- **Latest Catalog Snapshot**: `2026-12-25 13:42`
 - **Coverage Breakdown**: Chat & Reasoning: 126, Image Generation: 21, Video Generation: 69, Text-to-Speech (TTS): 24, Speech-to-Text (STT): 19, Embeddings: 7, Rerank: 16, Music Generation: 5, OCR / Document Parsing: 6
 - **Full Price Table**: [`PRICES.md`](./PRICES.md)
 - **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=repo)
