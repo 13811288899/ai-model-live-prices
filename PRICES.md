@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (293 Models)
 
-- **Catalog Snapshot**: `2026-12-25 20:43` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-26 06:43` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -54,7 +54,7 @@
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017-spot` | DeepSeek V4.1 Flash 1017 Spot | DeepSeek | 64K | $0.27 in / $1.08 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1214-fast` | DeepSeek V4.1 Flash 1214 Fast | DeepSeek | 64K | $0.648 in / $2.592 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1214-spot` | DeepSeek V4.1 Flash 1214 Spot | DeepSeek | 64K | $0.081 in / $0.324 out (per 1M tokens) |
-| `deepseek-v4-flash` | DeepSeek V4 Flash | DeepSeek | 64K | $0.1115 in / $0.223 out (per 1M tokens) |
+| `deepseek-v4-flash` | DeepSeek V4 Flash | DeepSeek | 64K | $0.1134 in / $0.2268 out (per 1M tokens) |
 | `deepseek/deepseek-r1` | DeepSeek R1 | DeepSeek | 64K | $0.8156 in / $3.2651 out (per 1M tokens) |
 | `deepseek/deepseek-r1-0528` | DeepSeek R1 0528 | DeepSeek | 64K | $0.675 in / $2.943 out (per 1M tokens) |
 | `deepseek/deepseek-v4-flash-vision-exp` | DeepSeek V4 Flash Vision Exp | DeepSeek | 64K | $0.2025 in / $0.81 out (per 1M tokens) |
@@ -63,7 +63,7 @@
 | `deepseek/deepseek-v4.1-flash-0910` | DeepSeek V4.1 Flash 0910 | DeepSeek | 64K | $0.4455 in / $1.782 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0688 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | DeepSeek V4.1 Flash 1017:tee | DeepSeek | 64K | $0.405 in / $1.62 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.027 in / $0.135 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.027 in / $0.1755 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | DeepSeek V4.1 Flash 1214:tee | DeepSeek | 64K | $0.81 in / $1.9575 out (per 1M tokens) |
 | `fireworks/inkling` | Inkling | Fireworks | — | $1.4283 in / $5.7846 out (per 1M tokens) |
 | `gemini-3-flash-preview` | Gemini 3 Flash Preview | Google | 1000K | $0.3375 in / $2.025 out (per 1M tokens) |
@@ -128,7 +128,7 @@
 | `stepfun-ai/Step-5` | Stepfun-ai Step 5 | Stepfun-ai | — | $1.35 in / $3.645 out (per 1M tokens) |
 | `stepfun/step-5` | StepFun Step 5 | StepFun | — | $1.35 in / $3.645 out (per 1M tokens) |
 | `stepfun/step-5-preview` | Step 5 Preview | StepFun | — | $1.5593 in / $4.4549 out (per 1M tokens) |
-| `tencent/glm-5.3` | Tencent GLM 5.3 | Tencent | 128K | $0.4725 in / $2.0979 out (per 1M tokens) |
+| `tencent/glm-5.3` | Tencent GLM 5.3 | Tencent | 128K | $0.54 in / $2.0979 out (per 1M tokens) |
 | `tencent/hy3` | Hy3 | Tencent | — | $0.2025 in / $0.81 out (per 1M tokens) |
 | `tencent/Hy4` | Hy4 | Tencent | — | $1.1259 in / $3.3763 out (per 1M tokens) |
 | `tngtech/deepseek-r1t2-chimera` | DeepSeek R1t2 Chimera | Tngtech | 64K | $1.35 in / $3.5438 out (per 1M tokens) |
@@ -183,10 +183,10 @@
 | `alibaba/happyhorse-1.1` | Happyhorse 1.1 | Qwen | — | $0.13338–$0.17253 / sec |
 | `alibaba/wan-2-7-t2v` | Wan 2.7 T2v | Qwen | — | $0.135–$0.2025 / sec |
 | `alibaba/wan-3-0-video` | Wan 3.0 Video | Qwen | — | $0.04725–$0.189 / sec |
-| `bytedance/seedance-2-0` | Seedance 2.0 | ByteDance | — | $0.050194–$0.944784 / sec |
+| `bytedance/seedance-2-0` | Seedance 2.0 | ByteDance | — | $0.044617–$0.839808 / sec |
 | `bytedance/seedance-2-0-fast` | Seedance 2.0 Fast | ByteDance | — | $0.038521–$0.330674 / sec |
 | `bytedance/seedance-2-0-mini` | Seedance 2.0 Mini | ByteDance | — | $0.018158–$0.091854 / sec |
-| `bytedance/seedance-2-5` | Seedance 2.5 | ByteDance | — | $0.074708–$0.631824 / sec |
+| `bytedance/seedance-2-5` | Seedance 2.5 | ByteDance | — | $0.066407–$0.986774 / sec |
 | `bytedance/seedance-2.5-flash` | Seedance 2.5 Flash | ByteDance | — | $0.055772–$0.20412 / sec |
 | `google/gemini-omni-1.1-flash` | Gemini Omni 1.1 Flash | Google | — | $0.140746–$0.281491 / sec |
 | `google/gemini-omni-1.2-flash` | Gemini Omni 1.2 Flash | Google | — | $0.140746–$0.281491 / sec |
