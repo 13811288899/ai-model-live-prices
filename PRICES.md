@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (293 Models)
 
-- **Catalog Snapshot**: `2026-12-26 13:42` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-26 20:43` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -61,14 +61,14 @@
 | `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $0.891 in / $2.673 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash` | DeepSeek V4.1 Flash | DeepSeek | 64K | $0.0911 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-0910` | DeepSeek V4.1 Flash 0910 | DeepSeek | 64K | $0.4455 in / $1.782 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0675 in / $0.405 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0607 in / $0.405 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | DeepSeek V4.1 Flash 1017:tee | DeepSeek | 64K | $0.405 in / $1.62 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0473 in / $0.297 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0741 in / $0.297 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | DeepSeek V4.1 Flash 1214:tee | DeepSeek | 64K | $0.81 in / $1.9575 out (per 1M tokens) |
 | `fireworks/inkling` | Inkling | Fireworks | — | $1.4283 in / $5.7846 out (per 1M tokens) |
 | `gemini-3-flash-preview` | Gemini 3 Flash Preview | Google | 1000K | $0.3375 in / $2.025 out (per 1M tokens) |
 | `gemini-3.6-flash` | Gemini 3.6 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
-| `gemini-3.7-flash` | Gemini 3.7 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
+| `gemini-3.7-flash` | Gemini 3.7 Flash | Google | 1000K | $0.9113 in / $4.5563 out (per 1M tokens) |
 | `gemini-3.8-flash` | Gemini 3.8 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
 | `gemini-4-argon` | Gemini 4 Argon | Google | 1000K | $5.4 in / $27 out (per 1M tokens) |
 | `glm-4.6` | GLM 4.6 | Zhipu GLM | 128K | $0.4455 in / $1.782 out (per 1M tokens) |
@@ -128,7 +128,7 @@
 | `stepfun-ai/Step-5` | Stepfun-ai Step 5 | Stepfun-ai | — | $1.35 in / $3.645 out (per 1M tokens) |
 | `stepfun/step-5` | StepFun Step 5 | StepFun | — | $1.35 in / $3.645 out (per 1M tokens) |
 | `stepfun/step-5-preview` | Step 5 Preview | StepFun | — | $1.5593 in / $4.4549 out (per 1M tokens) |
-| `tencent/glm-5.3` | Tencent GLM 5.3 | Tencent | 128K | $0.54 in / $2.0979 out (per 1M tokens) |
+| `tencent/glm-5.3` | Tencent GLM 5.3 | Tencent | 128K | $0.4725 in / $2.0979 out (per 1M tokens) |
 | `tencent/hy3` | Hy3 | Tencent | — | $0.2025 in / $0.81 out (per 1M tokens) |
 | `tencent/Hy4` | Hy4 | Tencent | — | $1.1259 in / $3.3763 out (per 1M tokens) |
 | `tngtech/deepseek-r1t2-chimera` | DeepSeek R1t2 Chimera | Tngtech | 64K | $1.35 in / $3.5438 out (per 1M tokens) |
@@ -136,7 +136,7 @@
 | `uncensored/glm-5.3` | Uncensored GLM 5.3 | Uncensored | 128K | $2.835 in / $8.9101 out (per 1M tokens) |
 | `uncensored/glm-5.3-flash` | Uncensored GLM 5.3 Flash | Uncensored | 128K | $0.5063 in / $1.6875 out (per 1M tokens) |
 | `uncensored/kimi-k3.1-pro` | Kimi K3.1 Pro | Uncensored | 200K | $6.75 in / $33.75 out (per 1M tokens) |
-| `x-ai/grok-4.20-multi-agent` | Grok 4.20 Multi Agent | xAI | 256K | $1.6875 in / $3.375 out (per 1M tokens) |
+| `x-ai/grok-4.20-multi-agent` | Grok 4.20 Multi Agent | xAI | 256K | $3.375 in / $6.75 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-flash` | Mimo V2.6 Flash | Xiaomi | — | $0.189 in / $0.378 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-flash-mopd` | Mimo V2.6 Flash Mopd | Xiaomi | — | $0.675 in / $1.35 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-pro` | Mimo V2.6 Pro | Xiaomi | — | $0.5873 in / $1.1745 out (per 1M tokens) |
