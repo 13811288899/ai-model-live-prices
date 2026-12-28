@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (291 Models)
 
-- **Catalog Snapshot**: `2026-12-28 14:03` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2026-12-29 06:14` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -53,7 +53,7 @@
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017-fast` | DeepSeek V4.1 Flash 1017 Fast | DeepSeek | 64K | $0.81 in / $3.24 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1017-spot` | DeepSeek V4.1 Flash 1017 Spot | DeepSeek | 64K | $0.27 in / $1.08 out (per 1M tokens) |
 | `deepseek-ai/DeepSeek-V4.1-Flash-1214-fast` | DeepSeek V4.1 Flash 1214 Fast | DeepSeek | 64K | $0.648 in / $2.592 out (per 1M tokens) |
-| `deepseek-ai/DeepSeek-V4.1-Flash-1214-spot` | DeepSeek V4.1 Flash 1214 Spot | DeepSeek | 64K | $0.081 in / $0.324 out (per 1M tokens) |
+| `deepseek-ai/DeepSeek-V4.1-Flash-1214-spot` | DeepSeek V4.1 Flash 1214 Spot | DeepSeek | 64K | $0.1013 in / $0.405 out (per 1M tokens) |
 | `deepseek-v4-flash` | DeepSeek V4 Flash | DeepSeek | 64K | $0.1115 in / $0.223 out (per 1M tokens) |
 | `deepseek/deepseek-r1` | DeepSeek R1 | DeepSeek | 64K | $0.8156 in / $3.2651 out (per 1M tokens) |
 | `deepseek/deepseek-r1-0528` | DeepSeek R1 0528 | DeepSeek | 64K | $0.675 in / $2.943 out (per 1M tokens) |
@@ -62,15 +62,15 @@
 | `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $0.891 in / $2.673 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash` | DeepSeek V4.1 Flash | DeepSeek | 64K | $0.0911 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-0910` | DeepSeek V4.1 Flash 0910 | DeepSeek | 64K | $0.4455 in / $1.782 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0675 in / $0.405 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0607 in / $0.405 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | DeepSeek V4.1 Flash 1017:tee | DeepSeek | 64K | $0.405 in / $1.62 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0709 in / $0.297 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0506 in / $0.297 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | DeepSeek V4.1 Flash 1214:tee | DeepSeek | 64K | $0.81 in / $1.9575 out (per 1M tokens) |
 | `fireworks/inkling` | Inkling | Fireworks | — | $1.4283 in / $5.7846 out (per 1M tokens) |
 | `gemini-3-flash-preview` | Gemini 3 Flash Preview | Google | 1000K | $0.3375 in / $2.025 out (per 1M tokens) |
 | `gemini-3.6-flash` | Gemini 3.6 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
 | `gemini-3.7-flash` | Gemini 3.7 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
-| `gemini-3.8-flash` | Gemini 3.8 Flash | Google | 1000K | $0.5063 in / $2.5312 out (per 1M tokens) |
+| `gemini-3.8-flash` | Gemini 3.8 Flash | Google | 1000K | $1.0125 in / $5.0625 out (per 1M tokens) |
 | `gemini-4-argon` | Gemini 4 Argon | Google | 1000K | $5.4 in / $27 out (per 1M tokens) |
 | `glm-4.6` | GLM 4.6 | Zhipu GLM | 128K | $0.4455 in / $1.782 out (per 1M tokens) |
 | `glm-4.7` | GLM 4.7 | Zhipu GLM | 128K | $0.4455 in / $1.782 out (per 1M tokens) |
@@ -78,7 +78,7 @@
 | `glm-5-turbo` | GLM 5 Turbo | Zhipu GLM | 128K | $1.1138 in / $4.9005 out (per 1M tokens) |
 | `glm-5v-turbo` | GLM 5v Turbo | Zhipu GLM | 128K | $1.1138 in / $4.9005 out (per 1M tokens) |
 | `google/gemini-2.5-pro` | Gemini 2.5 Pro | Google | 1000K | $1.6875 in / $13.5 out (per 1M tokens) |
-| `google/gemini-3.1-pro-preview` | Gemini 3.1 Pro Preview | Google | 1000K | $2.7 in / $16.2 out (per 1M tokens) |
+| `google/gemini-3.1-pro-preview` | Gemini 3.1 Pro Preview | Google | 1000K | $1.35 in / $8.1 out (per 1M tokens) |
 | `google/gemini-3.1-pro-preview-customtools` | Gemini 3.1 Pro Preview Customtools | Google | 1000K | $2.7 in / $16.2 out (per 1M tokens) |
 | `google/gemini-3.5-flash` | Gemini 3.5 Flash | Google | 1000K | $1.0125 in / $6.075 out (per 1M tokens) |
 | `google/gemini-4-carbon` | Gemini 4 Carbon | Google | 1000K | $5.94 in / $29.7 out (per 1M tokens) |
@@ -88,7 +88,7 @@
 | `grok-4.5` | Grok 4.5 | xAI | 256K | $2.7 in / $8.1 out (per 1M tokens) |
 | `grok-4.6` | Grok 4.6 | xAI | 256K | $2.7 in / $8.1 out (per 1M tokens) |
 | `grok-4.7` | Grok 4.7 | xAI | 256K | $2.7 in / $8.1 out (per 1M tokens) |
-| `inclusionai/ling-3.1-flash` | Ling 3.1 Flash | InclusionAI | — | $0.405 in / $1.215 out (per 1M tokens) |
+| `inclusionai/ling-3.1-flash` | Ling 3.1 Flash | InclusionAI | — | $0.4285 in / $1.2855 out (per 1M tokens) |
 | `liquid/lfm-3-1.7b:free` | Lfm 3.1.7b | Liquid | — | $0.027 in / $0.027 out (per 1M tokens) |
 | `meta/muse-ember-1.1` | Muse Ember 1.1 | Meta | — | $0.0945 in / $0.4725 out (per 1M tokens) |
 | `meta/muse-spark-1.1` | Muse Spark 1.1 | Meta | — | $1.6875 in / $5.7375 out (per 1M tokens) |
@@ -99,12 +99,12 @@
 | `MiniMaxAI/MiniMax-M3` | MiniMax M3 | MiniMax | 245K | $0.378 in / $1.485 out (per 1M tokens) |
 | `mistralai/mistral-large-4-0` | Mistral Large 4.0 | Mistral | 128K | $0.945 in / $2.835 out (per 1M tokens) |
 | `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $2.025 in / $15.9301 out (per 1M tokens) |
-| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.35 in / $10.8 out (per 1M tokens) |
+| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.35 in / $6.9768 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro-highspeed` | Kimi K3 1 Pro Highspeed | Moonshot | 200K | $5.4 in / $27 out (per 1M tokens) |
 | `moonshotai/kimi-k2.5` | Kimi K2.5 | Moonshot | 200K | $0.81 in / $4.05 out (per 1M tokens) |
-| `moonshotai/kimi-k2.6` | Kimi K2.6 | Moonshot | 200K | $0.8775 in / $4.6035 out (per 1M tokens) |
-| `moonshotai/kimi-k3-tee` | Kimi K3 Tee | Moonshot | 200K | $2.6424 in / $13.5688 out (per 1M tokens) |
+| `moonshotai/kimi-k2.6` | Kimi K2.6 | Moonshot | 200K | $0.81 in / $4.6035 out (per 1M tokens) |
 | `moonshotai/kimi-k3.1-pro:tee` | Kimi K3.1 Pro:tee | Moonshot | 200K | $5.4 in / $27 out (per 1M tokens) |
+| `moonshotai/kimi-k3:tee` | Kimi K3:tee | Moonshot | 200K | $2.6424 in / $13.5688 out (per 1M tokens) |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | Nemotron 3 Nano Omni 30b A3b Reasoning | NVIDIA | — | $0.081 in / $0.081 out (per 1M tokens) |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | Nemotron 3 Ultra 550b A55b | NVIDIA | — | $0.081 in / $0.081 out (per 1M tokens) |
 | `nvidia/nemotron-3.5-lightning:free` | Nemotron 3.5 Lightning | NVIDIA | — | $0.081 in / $0.081 out (per 1M tokens) |
@@ -156,12 +156,12 @@
 | `bytedance/dola-seedream-5-0-pro` | Dola Seedream 5.0 Pro | ByteDance | — | $0.0607 / image |
 | `bytedance/seedream-4-5` | Seedream 4.5 | ByteDance | — | $0.054 / image |
 | `bytedance/seedream-5-0-pro` | Seedream 5.0 Pro | ByteDance | — | $0.0607 / image |
-| `gemini-3-pro-image-preview` | Gemini 3 Pro Image Preview | Google | 1000K | $0.3564 / image |
-| `gemini-3.1-flash-image-preview` | Gemini 3.1 Flash Image Preview | Google | 1000K | $0.2242 / image |
+| `gemini-3-pro-image-preview` | Gemini 3 Pro Image Preview | Google | 1000K | $2.8566 in / $17.1396 out (per 1M tokens) |
 | `google/gemini-3-1-flash-lite-image` | Gemini 3.1 Flash Lite Image | Google | 1000K | $0.0796 / image |
 | `google/gemini-3-pro-image` | Gemini 3 Pro Image | Google | 1000K | $0.1809 / image |
 | `google/gemini-3-pro-image-edit` | Gemini 3 Pro Image Edit | Google | 1000K | $0.3375 / image |
 | `google/gemini-3-pro-image-preview-edit` | Gemini 3 Pro Image Preview Edit | Google | 1000K | $0.3375 / image |
+| `google/gemini-3.1-flash-image-preview` | Gemini 3.1 Flash Image Preview | Google | 1000K | $0.7142 in / $4.2849 out (per 1M tokens) |
 | `google/nano-banana-pro` | Nano Banana Pro | Google | — | $0.3375 / image |
 | `google/nano-banana-pro-edit` | Nano Banana Pro Edit | Google | — | $0.2025 / image |
 | `meta/muse-image` | Muse Image | Meta | — | $0.0135 / image |
@@ -296,7 +296,7 @@
 | `nvidia/nemotron-3.5-transcribe` | Nemotron 3.5 Transcribe | NVIDIA | — | $0.00135 / min |
 | `openai/gpt-transcribe` | GPT Transcribe | OpenAI | — | $0.006075 / min |
 | `openai/whisper-1` | Whisper 1 | OpenAI | — | $0.0081 / min |
-| `openai/whisper-large-v3` | Whisper Large V3 | OpenAI | — | $0.002025 / min |
+| `openai/whisper-large-v3` | Whisper Large V3 | OpenAI | — | $0.002498 / min |
 | `openai/whisper-large-v3-turbo` | Whisper Large V3 Turbo | OpenAI | — | $0.0009 / min |
 
 ## Embeddings
