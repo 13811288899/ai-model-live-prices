@@ -2,7 +2,7 @@
 
 An open, automatically refreshed price tracker covering **291 live AI models** across LLMs, image generation, video generation, text-to-speech, speech-to-text, embeddings, rerankers, music, and OCR.
 
-- **Latest Catalog Snapshot**: `2026-12-29 06:14`
+- **Latest Catalog Snapshot**: `2026-12-29 14:43`
 - **Coverage Breakdown**: Chat & Reasoning: 124, Image Generation: 21, Video Generation: 69, Text-to-Speech (TTS): 24, Speech-to-Text (STT): 19, Embeddings: 7, Rerank: 16, Music Generation: 5, OCR / Document Parsing: 6
 - **Full Price Table**: [`PRICES.md`](./PRICES.md)
 - **Interactive Filter & Search UI**: [666 AI Live Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=repo)
@@ -16,7 +16,7 @@ An open, automatically refreshed price tracker covering **291 live AI models** a
 | `openai/gpt-6-luna` | Chat & Reasoning | $0.135 in / $0.675 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017` | Chat & Reasoning | $0.0607 in / $0.405 out (per 1M tokens) |
 | `anthropic/claude-sonnet-5-5` | Chat & Reasoning | $2.7 in / $13.5 out (per 1M tokens) |
-| `gemini-3.7-flash` | Chat & Reasoning | $0.5063 in / $2.5312 out (per 1M tokens) |
+| `gemini-3.7-flash` | Chat & Reasoning | $1.0125 in / $5.0625 out (per 1M tokens) |
 | `MiniMaxAI/MiniMax-M3` | Chat & Reasoning | $0.378 in / $1.485 out (per 1M tokens) |
 | `google/veo-3.1-lite` | Video Generation | $0.0675–$0.108 / sec |
 
