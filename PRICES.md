@@ -1,6 +1,6 @@
 # Full AI Model Live Prices (309 Models)
 
-- **Catalog Snapshot**: `2027-01-02 13:45` (auto-refreshed every 6 hours)
+- **Catalog Snapshot**: `2027-01-02 20:42` (auto-refreshed every 6 hours)
 - **Source Feed**: [`catalog/shelf.json`](https://www.666gogogo.com/catalog/shelf.json)
 - **Interactive Filter & Search**: [Live Model Pricing Tool](https://www.666gogogo.com/en/tools/ai-api-prices.html?utm_source=github&utm_medium=prices)
 - **Hong Kong Live Access Notes**: [HK Real-Time Test & Card Support](https://www.666gogogo.com/hk/hong-kong-ai-live-test.html?utm_source=github&utm_medium=prices)
@@ -26,7 +26,6 @@
 | `alibaba/qwen3.7-max` | Qwen3.7 Max | Qwen | 128K | $1.9913 in / $5.9738 out (per 1M tokens) |
 | `alibaba/qwen3.8-max` | Qwen3.8 Max | Qwen | 128K | $2.295 in / $6.885 out (per 1M tokens) |
 | `alibaba/qwen4-max` | Qwen4 Max | Qwen | 32K | $1.62 in / $4.86 out (per 1M tokens) |
-| `alibaba:deepseek/deepseek-v4-pro` | DeepSeek V4 Pro | DeepSeek | 64K | $0.891 in / $2.673 out (per 1M tokens) |
 | `anthropic/claude-fable-5` | Claude Fable 5 | Anthropic | 200K | $13.5 in / $67.5 out (per 1M tokens) |
 | `anthropic/claude-fable-5-1` | Claude Fable 5.1 | Anthropic | 200K | $13.5 in / $67.5 out (per 1M tokens) |
 | `anthropic/claude-fable-5.2` | Claude Fable 5.2 | Anthropic | 200K | $10.8 in / $54 out (per 1M tokens) |
@@ -61,11 +60,12 @@
 | `deepseek/deepseek-r1-0528` | DeepSeek R1 0528 | DeepSeek | 64K | $0.675 in / $2.943 out (per 1M tokens) |
 | `deepseek/deepseek-v3.2:tee` | DeepSeek V3.2:tee | DeepSeek | 64K | $1.917 in / $6.3451 out (per 1M tokens) |
 | `deepseek/deepseek-v4-flash-vision-exp` | DeepSeek V4 Flash Vision Exp | DeepSeek | 64K | $0.2025 in / $0.81 out (per 1M tokens) |
+| `deepseek/deepseek-v4-pro` | DeepSeek V4 Pro | DeepSeek | 64K | $0.5704 in / $1.1407 out (per 1M tokens) |
 | `deepseek/deepseek-v4-pro-0423` | DeepSeek V4 Pro 0423 | DeepSeek | 64K | $1.3365 in / $2.6738 out (per 1M tokens) |
 | `deepseek/deepseek-v4-pro-0813` | DeepSeek V4 Pro 0813 | DeepSeek | 64K | $0.891 in / $2.673 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash` | DeepSeek V4.1 Flash | DeepSeek | 64K | $0.0911 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-0910` | DeepSeek V4.1 Flash 0910 | DeepSeek | 64K | $0.4455 in / $1.782 out (per 1M tokens) |
-| `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0607 in / $0.405 out (per 1M tokens) |
+| `deepseek/deepseek-v4.1-flash-1017` | DeepSeek V4.1 Flash 1017 | DeepSeek | 64K | $0.0756 in / $0.3645 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1017:tee` | DeepSeek V4.1 Flash 1017:tee | DeepSeek | 64K | $0.405 in / $1.62 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1214` | DeepSeek V4.1 Flash 1214 | DeepSeek | 64K | $0.0473 in / $0.297 out (per 1M tokens) |
 | `deepseek/deepseek-v4.1-flash-1214:tee` | DeepSeek V4.1 Flash 1214:tee | DeepSeek | 64K | $0.81 in / $1.9575 out (per 1M tokens) |
@@ -77,11 +77,10 @@
 | `gemini-4-argon` | Gemini 4 Argon | Google | 1000K | $5.4 in / $27 out (per 1M tokens) |
 | `glm-4.6` | GLM 4.6 | Zhipu GLM | 128K | $0.4455 in / $1.782 out (per 1M tokens) |
 | `glm-4.7` | GLM 4.7 | Zhipu GLM | 128K | $0.4455 in / $1.782 out (per 1M tokens) |
-| `glm-5` | GLM 5 | Zhipu GLM | 128K | $0.891 in / $4.0095 out (per 1M tokens) |
 | `glm-5-turbo` | GLM 5 Turbo | Zhipu GLM | 128K | $1.1138 in / $4.9005 out (per 1M tokens) |
 | `glm-5v-turbo` | GLM 5v Turbo | Zhipu GLM | 128K | $1.1138 in / $4.9005 out (per 1M tokens) |
 | `google/gemini-2.5-pro` | Gemini 2.5 Pro | Google | 1000K | $1.6875 in / $13.5 out (per 1M tokens) |
-| `google/gemini-3.1-pro-preview` | Gemini 3.1 Pro Preview | Google | 1000K | $1.35 in / $8.1 out (per 1M tokens) |
+| `google/gemini-3.1-pro-preview` | Gemini 3.1 Pro Preview | Google | 1000K | $2.7 in / $16.2 out (per 1M tokens) |
 | `google/gemini-3.1-pro-preview-customtools` | Gemini 3.1 Pro Preview Customtools | Google | 1000K | $2.7 in / $16.2 out (per 1M tokens) |
 | `google/gemini-3.5-flash` | Gemini 3.5 Flash | Google | 1000K | $1.0125 in / $6.075 out (per 1M tokens) |
 | `google/gemini-4-carbon` | Gemini 4 Carbon | Google | 1000K | $5.94 in / $29.7 out (per 1M tokens) |
@@ -107,7 +106,7 @@
 | `MiniMaxAI/MiniMax-M3` | MiniMax M3 | MiniMax | 245K | $0.378 in / $1.485 out (per 1M tokens) |
 | `mistralai/mistral-large-4-0` | Mistral Large 4.0 | Mistral | 128K | $0.945 in / $2.835 out (per 1M tokens) |
 | `moonshot/kimi-k3` | Kimi K3 | Moonshot | 200K | $0.81 in / $20.25 out (per 1M tokens) |
-| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.62 in / $6.7501 out (per 1M tokens) |
+| `moonshot/kimi-k3-1-pro` | Kimi K3 1 Pro | Moonshot | 200K | $1.35 in / $6.75 out (per 1M tokens) |
 | `moonshot/kimi-k3-1-pro-highspeed` | Kimi K3 1 Pro Highspeed | Moonshot | 200K | $5.4 in / $27 out (per 1M tokens) |
 | `moonshotai/kimi-k2.5` | Kimi K2.5 | Moonshot | 200K | $0.81 in / $4.05 out (per 1M tokens) |
 | `moonshotai/kimi-k2.6` | Kimi K2.6 | Moonshot | 200K | $0.8775 in / $4.6035 out (per 1M tokens) |
@@ -135,7 +134,7 @@
 | `qwen/qwen3.6-plus` | Qwen3.6 Plus | Qwen | 128K | $0.4388 in / $2.6325 out (per 1M tokens) |
 | `Qwen/Qwen3.7-Plus` | Qwen3.7 Plus | Qwen | 128K | $0.432 in / $1.728 out (per 1M tokens) |
 | `Qwen/Qwen3.8-2.4T-A95B` | Qwen3.8 2.4T A95B | Qwen | 128K | $2.7 in / $8.1 out (per 1M tokens) |
-| `qwen/qwen3.8-27b` | Qwen3.8 27b | Qwen | 128K | $0.1485 in / $1.8225 out (per 1M tokens) |
+| `qwen/qwen3.8-27b` | Qwen3.8 27b | Qwen | 128K | $0.2362 in / $2.025 out (per 1M tokens) |
 | `qwen/qwen3.8-27b:tee` | Qwen3.8 27b:tee | Qwen | 128K | $0.1013 in / $2.106 out (per 1M tokens) |
 | `Qwen/Qwen3.8-Flash` | Qwen3.8 Flash | Qwen | 128K | $0.2025 in / $0.6345 out (per 1M tokens) |
 | `qwen/qwen3.8-max-0902` | Qwen3.8 Max 0902 | Qwen | 128K | $2.2275 in / $6.6838 out (per 1M tokens) |
@@ -152,6 +151,7 @@
 | `xiaomi/mimo-v2.6-pro` | Mimo V2.6 Pro | Xiaomi | — | $0.5873 in / $1.1745 out (per 1M tokens) |
 | `xiaomi/mimo-v2.6-pro-ultraspeed` | Mimo V2.6 Pro Ultraspeed | Xiaomi | — | $5.8725 in / $11.745 out (per 1M tokens) |
 | `z-ai/glm-4.5` | GLM 4.5 | Zhipu GLM | 128K | $0.81 in / $2.97 out (per 1M tokens) |
+| `z-ai/glm-5` | GLM 5 | Zhipu GLM | 128K | $0.891 in / $4.0095 out (per 1M tokens) |
 | `z-ai/glm-5.1:tee` | GLM 5.1:tee | Zhipu GLM | 128K | $2.6325 in / $8.37 out (per 1M tokens) |
 | `z-ai/glm-5.3-flash:tee` | GLM 5.3 Flash:tee | Zhipu GLM | 128K | $0.108 in / $0.675 out (per 1M tokens) |
 | `z-ai/glm-5.3:free` | GLM 5.3 | Zhipu GLM | 128K | $0.0567 in / $0.0567 out (per 1M tokens) |
